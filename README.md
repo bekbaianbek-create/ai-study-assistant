@@ -1,1 +1,164 @@
-# ai-study-assistant
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Study Assistant | ҰБТ дайындық</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body{
+    margin:0;
+    font-family:'Poppins', sans-serif;
+    background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    color:white;
+}
+header{
+    text-align:center;
+    padding:40px 20px;
+}
+header h1{
+    font-family:'Orbitron', sans-serif;
+    font-size:38px;
+    letter-spacing:2px;
+    color:#00f7ff;
+}
+section{
+    padding:40px 10%;
+}
+.card{
+    background:rgba(255,255,255,0.05);
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:15px;
+    backdrop-filter: blur(10px);
+    box-shadow:0 0 20px rgba(0,255,255,0.2);
+}
+h2{
+    color:#00f7ff;
+}
+button{
+    background:#00f7ff;
+    border:none;
+    padding:10px 15px;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:600;
+    margin-top:10px;
+}
+button:hover{
+    background:#00c3cc;
+}
+.highlight{
+    color:#00f7ff;
+    font-weight:600;
+}
+footer{
+    text-align:center;
+    padding:20px;
+    font-size:14px;
+    opacity:0.7;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>AI Study Assistant</h1>
+<p>ҰБТ-ға арналған заманауи цифрлық көмекші</p>
+</header>
+
+<section>
+<h2>📚 Дайын AI сұраныстары (Prompt Library)</h2>
+
+<div class="card">
+<h3>Тақырыпты қарапайым түсіну</h3>
+<p>Кез келген пәннің тақырыбын жеңіл әрі мысалмен түсіндіру.</p>
+<button onclick="copyText('Мен 11-сынып оқушысымын. Маған [пән] бойынша [тақырып] тақырыбын қарапайым тілмен мысалдармен түсіндір.')">Көшіру</button>
+</div>
+
+<div class="card">
+<h3>ҰБТ форматына сай тест құрастыру</h3>
+<p>ҰБТ стилінде 10 сұрақ + жауап кілті.</p>
+<button onclick="copyText('Маған [пән] пәнінен [тақырып] бойынша ҰБТ форматына сай 10 тест сұрағы және жауап кілтін жаса.')">Көшіру</button>
+</div>
+
+<div class="card">
+<h3>Қиын деңгейдегі есептер</h3>
+<p>Логикалық және күрделі сұрақтар.</p>
+<button onclick="copyText('Маған [тақырып] бойынша жоғары деңгейдегі 5 қиын есеп құрастыр.')">Көшіру</button>
+</div>
+
+<div class="card">
+<h3>Қателерді талдау</h3>
+<p>Өз шешіміңді тексеру.</p>
+<button onclick="copyText('Мына есептің шешімін тексеріп, қате кеткен жерімді түсіндір: [шешім мәтіні]')">Көшіру</button>
+</div>
+
+<div class="card">
+<h3>Қысқа конспект жасау</h3>
+<p>Ең маңызды формулалар мен анықтамалар.</p>
+<button onclick="copyText('Маған [тақырып] бойынша ҰБТ-ға арналған қысқаша конспект жаса.')">Көшіру</button>
+</div>
+
+<div class="card">
+<h3>Апталық дайындық жоспары</h3>
+<p>Жеке дайындық алгоритмі.</p>
+<button onclick="copyText('Менің ҰБТ-ға дейін [ай саны] ай уақытым бар. Апталық дайындық жоспарын жасап бер.')">Көшіру</button>
+</div>
+
+</section>
+
+<section>
+<h2>🧠 ЖИ-ді Дұрыс Пайдалану Нұсқаулығы</h2>
+
+<div class="card">
+<p><span class="highlight">ЖИ – сіздің көмекшіңіз.</span> Ол сіздің орныңызға оқымайды, бірақ түсінуге көмектеседі.</p>
+
+<p><span class="highlight">1️⃣ Нақты сұрақ қой.</span><br>
+Пәнді, тақырыпты және деңгейді көрсет.</p>
+
+<p><span class="highlight">2️⃣ Түсіндірмені сұра.</span><br>
+Жауапты ғана емес, қалай шыққанын сұра.</p>
+
+<p><span class="highlight">3️⃣ Қателермен жұмыс жаса.</span><br>
+Өз шешіміңді жазып, тексертіп отыр.</p>
+
+<p><span class="highlight">4️⃣ Уақытқа тест орында.</span><br>
+Өзіңді нақты ҰБТ форматына дайында.</p>
+
+<p><span class="highlight">5️⃣ Адал қолдан.</span><br>
+Бақылау немесе емтихан кезінде қолданба.</p>
+</div>
+
+</section>
+
+<section>
+<h2>🚀 AI Study жүйесінің артықшылықтары</h2>
+
+<div class="card">
+<ul>
+<li>⚡ Жылдам жауап</li>
+<li>🎯 Жеке деңгейге бейімделу</li>
+<li>📊 Қателерді талдау мүмкіндігі</li>
+<li>🕒 24/7 қолжетімділік</li>
+<li>📖 Жеке репетитор функциясы</li>
+</ul>
+</div>
+
+</section>
+
+<footer>
+AI Study Assistant © 2026 | Ғылыми жоба прототипі
+</footer>
+
+<script>
+function copyText(text){
+    navigator.clipboard.writeText(text);
+    alert("Промпт көшірілді!");
+}
+</script>
+
+</body>
+</html>
